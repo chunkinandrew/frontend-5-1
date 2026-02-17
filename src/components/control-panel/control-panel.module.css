@@ -1,0 +1,17 @@
+.controlpanel {
+	display: flex;
+	height: 25px;
+	border-bottom: 2px solid #444;
+	padding: 10px;
+}
+
+.search {
+	width: 85%;
+}
+
+.sortingButton {
+	width: 25px;
+	height: 25px;
+	display: block;
+	margin: 0 10px;
+}
